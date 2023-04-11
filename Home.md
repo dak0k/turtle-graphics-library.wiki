@@ -4,7 +4,7 @@ The Turtle Graphics Library is a graphics library for C# that provides a simple 
 ### Installation
 To use the Turtle Graphics Library in your C# project, you can follow these steps:
 
-Download the Turtle Graphics Library from the [GitHub repository](https://github.com/username/turtle-library-csharp).
+Download the Turtle Graphics Library from the [GitHub repository](https://github.com/Dak00/turtle-cSharp-easy).
 Extract the downloaded ZIP file to a location of your choice.
 In your C# project, right-click on the References node in the Solution Explorer and select "Add Reference".
 Browse to the location where you extracted the Turtle Graphics Library and select the DLL file (e.g., TurtleGraphics.dll).
@@ -62,12 +62,13 @@ In this example, we create a Turtle object and a PictureBox object to serve as t
 
 You can customize the turtle's movements and drawing commands, as well as the canvas size, background color, and other settings, to create your own graphical designs using the Turtle Graphics Library in C#.
 <br>
+
 ### Contributing
-If you would like to contribute to the Turtle Graphics Library, you can fork the [GitHub repository](https://github.com/username/turtle-library-csharp) and submit pull requests with your changes. Please follow the [contributing guidelines](https://github.com/username/turtle-library-csharp/blob/main/CONTRIBUTING.md) for more information on how to contribute to the project.
+If you would like to contribute to the Turtle Graphics Library, you can fork the [GitHub repository](https://github.com/Dak00/turtle-cSharp-easy) and submit pull requests with your changes. Please follow the [contributing guidelines](https://github.com/Dak00/turtle-cSharp-easy/blob/main/CONTRIBUTING.md) for more information on how to contribute to the project.
 
 
 ### License
-The Turtle Graphics Library is released under the [MIT License](https://github.com/username/turtle-library-csharp/blob/main/LICENSE), which allows for free use, modification, and distribution of the library,
+The Turtle Graphics Library is released under the [MIT License](https://github.com/Dak00/turtle-cSharp-easy), which allows for free use, modification, and distribution of the library,
 
 
 
